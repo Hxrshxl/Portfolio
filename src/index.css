@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-serif: "Instrument Serif", ui-serif, Georgia, serif;
+  --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Palette taken from the intro video */
+  --color-ink: #0b1736;
+  --color-ink-2: #3b4766;
+  --color-mute: #6b7591;
+  --color-line: #e3e8f5;
+  --color-paper: #ffffff;
+  --color-mist: #f5f7ff;
+  --color-haze: #e9eeff;
+  --color-blue: #2453e6;
+  --color-blue-deep: #1638b8;
+  --color-blue-soft: #dfe7ff;
+  --color-go: #16a34a;
+  --color-stop: #e04848;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
+  overflow-x: clip;
+}
+body {
+  @apply bg-mist font-sans text-ink antialiased;
+  overflow-x: clip;
+}
+::selection { background: var(--color-blue); color: #fff; }
+:focus-visible { outline: 2px solid var(--color-blue); outline-offset: 3px; border-radius: 8px; }
+
+/* Soft blue glow like the video's backgrounds */
+@utility bg-aura {
+  background:
+    radial-gradient(40% 50% at 85% 10%, rgba(36, 83, 230, 0.14), transparent 70%),
+    radial-gradient(35% 45% at 10% 90%, rgba(36, 83, 230, 0.10), transparent 70%),
+    linear-gradient(180deg, #f8faff 0%, #eef2ff 100%);
+}
+@utility card {
+  background: #fff;
+  border: 1px solid var(--color-line);
+  border-radius: 14px;
+  box-shadow: 0 1px 2px rgba(11, 23, 54, 0.04), 0 8px 24px -12px rgba(11, 23, 54, 0.10);
+}
+@utility eyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-blue);
+}
+
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@keyframes draw { from { stroke-dashoffset: var(--len); } to { stroke-dashoffset: 0; } }
+@keyframes pulse-ring { 0% { transform: scale(1); opacity: .6; } 100% { transform: scale(1.9); opacity: 0; } }
+@keyframes dash-flow { to { stroke-dashoffset: -20; } }
+
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity .8s cubic-bezier(.2,.7,.2,1), transform .8s cubic-bezier(.2,.7,.2,1);
+  transition-delay: var(--delay, 0ms);
+}
+.reveal.is-visible { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; }
+  .reveal { opacity: 1; transform: none; }
+}
