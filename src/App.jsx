@@ -1,7 +1,28 @@
+import { useCallback, useEffect, useState } from "react";
+import Navbar from "./components/Navbar.jsx";
+import { profile } from "./data.js";
+
 export default function App() {
+  const [palette, setPalette] = useState(false);
+  const close = useCallback(() => setPalette(false), []);
+
+  useEffect(() => {
+    const onKey = (e) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
+        e.preventDefault();
+        setPalette((p) => !p);
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    console.log(`%c ${profile.name} · press ⌘K / Ctrl+K `, "background:#2453e6;color:#fff;font-weight:700;padding:8px 12px;border-radius:999px");
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
+
   return (
-    <main className="grid min-h-dvh place-items-center">
-      <p className="font-semibold">Something new is on the way.</p>
-    </main>
+    <>
+      <Navbar onOpenPalette={() => setPalette(true)} />
+      <main>
+      </main>
+    </>
   );
 }
