@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from "react";
 import Navbar from "./components/Navbar.jsx";
+import CommandPalette from "./components/CommandPalette.jsx";
 import { profile } from "./data.js";
 
 export default function App() {
@@ -21,6 +22,7 @@ export default function App() {
   return (
     <>
       <Navbar onOpenPalette={() => setPalette(true)} />
+      <CommandPalette open={palette} onClose={close} />
       <main>
       </main>
     </>
