@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from "react";
 import Navbar from "./components/Navbar.jsx";
 import CommandPalette from "./components/CommandPalette.jsx";
 import Hero from "./components/Hero.jsx";
+import Now from "./components/Now.jsx";
 import { profile } from "./data.js";
 
 export default function App() {
@@ -26,6 +27,7 @@ export default function App() {
       <CommandPalette open={palette} onClose={close} />
       <main>
         <Hero />
+        <Now />
       </main>
     </>
   );
