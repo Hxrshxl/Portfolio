@@ -4,6 +4,7 @@ import CommandPalette from "./components/CommandPalette.jsx";
 import Hero from "./components/Hero.jsx";
 import Impact from "./components/Impact.jsx";
 import Now from "./components/Now.jsx";
+import Changelog from "./components/Changelog.jsx";
 import { profile } from "./data.js";
 
 export default function App() {
@@ -30,6 +31,7 @@ export default function App() {
         <Hero />
         <Now />
         <Impact />
+        <Changelog />
       </main>
     </>
   );
