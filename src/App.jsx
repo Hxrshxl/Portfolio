@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from "react";
 import Navbar from "./components/Navbar.jsx";
 import CommandPalette from "./components/CommandPalette.jsx";
 import Hero from "./components/Hero.jsx";
+import Impact from "./components/Impact.jsx";
 import Now from "./components/Now.jsx";
 import { profile } from "./data.js";
 
@@ -28,6 +29,7 @@ export default function App() {
       <main>
         <Hero />
         <Now />
+        <Impact />
       </main>
     </>
   );
