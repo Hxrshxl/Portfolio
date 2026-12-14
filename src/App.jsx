@@ -5,6 +5,7 @@ import Hero from "./components/Hero.jsx";
 import Impact from "./components/Impact.jsx";
 import Now from "./components/Now.jsx";
 import Changelog from "./components/Changelog.jsx";
+import CodePatterns from "./components/CodePatterns.jsx";
 import { profile } from "./data.js";
 
 export default function App() {
@@ -32,6 +33,7 @@ export default function App() {
         <Now />
         <Impact />
         <Changelog />
+        <CodePatterns />
       </main>
     </>
   );
