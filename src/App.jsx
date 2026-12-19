@@ -6,6 +6,7 @@ import Impact from "./components/Impact.jsx";
 import Now from "./components/Now.jsx";
 import Changelog from "./components/Changelog.jsx";
 import CodePatterns from "./components/CodePatterns.jsx";
+import Projects from "./components/Projects.jsx";
 import Toolbox from "./components/Toolbox.jsx";
 import Experiments from "./components/Experiments.jsx";
 import { profile } from "./data.js";
@@ -36,6 +37,7 @@ export default function App() {
         <Impact />
         <Changelog />
         <CodePatterns />
+        <Projects />
         <Toolbox />
         <Experiments />
       </main>
