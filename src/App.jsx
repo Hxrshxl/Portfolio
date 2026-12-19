@@ -9,6 +9,7 @@ import CodePatterns from "./components/CodePatterns.jsx";
 import Projects from "./components/Projects.jsx";
 import Toolbox from "./components/Toolbox.jsx";
 import Experiments from "./components/Experiments.jsx";
+import Contact from "./components/Contact.jsx";
 import { profile } from "./data.js";
 
 export default function App() {
@@ -40,6 +41,7 @@ export default function App() {
         <Projects />
         <Toolbox />
         <Experiments />
+        <Contact />
       </main>
     </>
   );
