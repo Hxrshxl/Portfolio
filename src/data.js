@@ -126,6 +126,15 @@ export const skills = toolbox.flatMap((g) => g.items);
 export const githubUrl = "https://github.com/Hxrshxl";
 export const projects = [
   {
+    name: "Ringo",
+    repo: "Ringo",
+    live: "https://ringo-silk.vercel.app",
+    tagline: "WhatsApp reminders that actually nag you.",
+    detail: "Text \u201cremind me to pay rent on the 1st\u201d and an LLM turns it into a schedule. A queue fires it on WhatsApp at the right time, then keeps nudging at 15 minutes, 1 hour and 3 hours until you reply DONE. A Turborepo monorepo with an API, a worker and a web dashboard; the landing page is live.",
+    stack: ["TypeScript", "Fastify", "BullMQ", "Redis", "PostgreSQL", "Prisma", "Next.js", "Claude"],
+    status: "Building",
+  },
+  {
     name: "PGBook",
     repo: "PGBook",
     tagline: "Run a paying-guest business from one screen.",
@@ -138,14 +147,6 @@ export const projects = [
     tagline: "Multi-tenant AI agents that resolve support tickets, not just answer them.",
     detail: "A LangGraph workflow routes each ticket: a knowledge agent answers from docs with RAG, an action agent works through MCP tools, a policy step checks the result, and a human approves or it escalates.",
     stack: ["Python", "FastAPI", "LangGraph", "MCP", "pgvector", "Redis", "Next.js"],
-    status: "Building",
-  },
-  {
-    name: "NudgeMe",
-    repo: "NudgeMe",
-    tagline: "Reminders you set by texting, in plain language, on WhatsApp.",
-    detail: "\u201cRemind me to pay rent on the 1st\u201d is parsed by an LLM, scheduled on a queue and sent back as a WhatsApp nudge at the right time. A Turborepo monorepo with an API, a worker and a web dashboard.",
-    stack: ["TypeScript", "Fastify", "BullMQ", "Redis", "PostgreSQL", "Prisma", "Next.js"],
     status: "Building",
   },
   {

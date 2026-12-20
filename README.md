@@ -82,8 +82,8 @@ Run a paying-guest business from one screen. Rooms and beds, tenants, rent with 
 Multi-tenant AI agents that resolve support tickets, not just answer them. A LangGraph workflow routes each ticket: a knowledge agent answers from docs with RAG, an action agent works through MCP tools, a policy step checks the result, and a human approves or it escalates.
 *Python, FastAPI, LangGraph, MCP, PostgreSQL + pgvector, Redis, Next.js*
 
-### [NudgeMe](https://github.com/Hxrshxl/NudgeMe) (in progress)
-Reminders you set by texting, in plain language, on WhatsApp. "Remind me to pay rent on the 1st" is parsed by an LLM, queued and sent back as a nudge at the right time. Turborepo monorepo with an API, a worker and a web dashboard.
+### [Ringo](https://github.com/Hxrshxl/Ringo) (in progress) · [live site](https://ringo-silk.vercel.app)
+WhatsApp reminders that actually nag you. "Remind me to pay rent on the 1st" is parsed by an LLM, queued and sent on WhatsApp at the right time, then followed up until you reply DONE. Turborepo monorepo with an API, a worker and a web dashboard.
 *TypeScript, Fastify, BullMQ, Redis, PostgreSQL, Prisma, Next.js*
 
 ### [Job Automation Pipeline](https://github.com/Hxrshxl/jobAutomation)

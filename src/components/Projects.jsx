@@ -33,10 +33,7 @@ export default function Projects() {
         <ol className="mt-14 border-t border-line">
           {projects.map((p, i) => (
             <Reveal as="li" key={p.repo} delay={Math.min(i, 4) * 60} className="border-b border-line">
-              <a
-                href={`${githubUrl}/${p.repo}`}
-                target="_blank"
-                rel="noreferrer"
+              <div
                 className="group relative isolate grid gap-x-8 gap-y-4 py-8 sm:grid-cols-[3.5rem_minmax(0,1fr)_auto] sm:py-10"
               >
                 <span aria-hidden="true" className="absolute inset-y-0 -inset-x-5 -z-10 rounded-2xl bg-white opacity-0 shadow-[0_10px_30px_-12px_rgba(11,23,54,.18)] ring-1 ring-line transition-opacity duration-300 group-hover:opacity-100 sm:-inset-x-6" />
@@ -44,8 +41,23 @@ export default function Projects() {
 
                 <div className="min-w-0">
                   <div className="flex flex-wrap items-center gap-3">
-                    <h3 className="text-2xl font-extrabold tracking-tight sm:text-[1.75rem]">{p.name}</h3>
+                    <h3 className="text-2xl font-extrabold tracking-tight sm:text-[1.75rem]">
+                      {/* The whole card opens the repo; the live-site link sits above it. */}
+                      <a href={`${githubUrl}/${p.repo}`} target="_blank" rel="noreferrer" className="after:absolute after:inset-0 after:content-['']">
+                        {p.name}
+                      </a>
+                    </h3>
                     {p.status && <Status label={p.status} />}
+                    {p.live && (
+                      <a
+                        href={p.live}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="relative z-10 inline-flex items-center gap-1.5 rounded-full bg-blue px-3 py-1 text-xs font-semibold text-white shadow-[0_6px_16px_-6px_rgba(36,83,230,.7)] transition-colors hover:bg-blue-deep"
+                      >
+                        Live site <Icon name="external" className="size-3.5" />
+                      </a>
+                    )}
                   </div>
                   <p className="mt-2 text-lg font-medium text-pretty text-ink-2">{p.tagline}</p>
                   <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-pretty text-mute">{p.detail}</p>
@@ -61,7 +73,7 @@ export default function Projects() {
                 <span className="hidden size-12 place-items-center self-center rounded-full ring-1 ring-line transition duration-300 group-hover:bg-ink group-hover:text-white group-hover:ring-ink sm:grid">
                   <Icon name="arrowUpRight" className="size-5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                 </span>
-              </a>
+              </div>
             </Reveal>
           ))}
         </ol>
