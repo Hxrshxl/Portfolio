@@ -91,8 +91,8 @@ From job boards to a tailored resume, every 12 hours. Scrapes five job boards, f
 *Next.js, TypeScript, MongoDB, Playwright, OpenAI, Google Drive & Sheets APIs*
 
 ### [Habit Ledger](https://github.com/Hxrshxl/Habit-Ledger)
-A spreadsheet habit tracker rebuilt as a calm little SaaS. Monthly grid, skip days that pause streaks instead of breaking them, quantity habits, weekly targets and an AI coach. SQLite through Node's built-in module, so there is no database to install.
-*Next.js 15, React 19, TypeScript, SQLite*
+A spreadsheet habit tracker rebuilt as a calm little SaaS. Monthly grid, skip days that pause streaks instead of breaking them, quantity habits, weekly targets, goals and milestones, and a Gemini-powered AI coach. Data lives in MongoDB, with a weekly summary email.
+*Next.js 15, React 19, TypeScript, MongoDB, Gemini*
 
 ### [AI Career Compass](https://github.com/Hxrshxl/Ai-Career-Compass)
 An AI career coach for the whole job hunt: ATS-friendly resume builder, cover letters written from the job description, mock interviews with feedback, and weekly industry insights.

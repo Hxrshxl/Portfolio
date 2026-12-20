@@ -160,8 +160,8 @@ export const projects = [
     name: "Habit Ledger",
     repo: "Habit-Ledger",
     tagline: "A spreadsheet habit tracker, rebuilt as a calm little SaaS.",
-    detail: "Monthly grid, skip days that pause streaks instead of breaking them, quantity habits, weekly targets and an AI coach. SQLite through Node\u2019s built-in module, so there is no database to install.",
-    stack: ["Next.js 15", "React 19", "TypeScript", "SQLite"],
+    detail: "Monthly grid, skip days that pause streaks instead of breaking them, quantity habits, weekly targets, goals and milestones, and a Gemini-powered AI coach. Data lives in MongoDB, with a weekly summary email.",
+    stack: ["Next.js 15", "React 19", "TypeScript", "MongoDB", "Gemini"],
   },
   {
     name: "AI Career Compass",
